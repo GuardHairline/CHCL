@@ -1,0 +1,8 @@
+{
+    "1": "scripts/configs/local_cmmg/seq1_15.json",
+    "2": "scripts/configs/local_cmmg/seq2_15.json",
+    "3": "scripts/configs/local_cmmg/seq1_17.json",
+    "4": "scripts/configs/local_cmmg/seq2_17.json",
+    "5": "scripts/configs/local_cmmg/seq1_mix.json",
+    "6": "scripts/configs/local_cmmg/seq2_mix.json"
+}
