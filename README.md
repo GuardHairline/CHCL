@@ -2,7 +2,7 @@
 
 **CHCL: A Cross-Modal Framework for Continual Learning Across Heterogeneous Tasks**
 
-AAAI-27 · Main Track
+AAAI-27 · Main Track · [arXiv:2612.43227](https://arxiv.org/abs/2612.43227) · [PDF](https://arxiv.org/pdf/2612.43227)
 
 Mengting Hu, Xuan Li, Zhixin Han, Peiyu Xu, Zhiyuan Guang, Xiaoru Zhang, Wenjie Xue, Sicheng Wei, Bingyang Fan, Junpeng Huang, Yuhua Zhao, Hang Gao
 
